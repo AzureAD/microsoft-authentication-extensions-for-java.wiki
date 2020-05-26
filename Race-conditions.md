@@ -7,7 +7,7 @@ Due to unreliable nature of file locks on mac + Linux next race conditions might
 Majority of token cache updates happens in context of silent calls (when RT is used), So result of failed save tokens operation is additional MSAL request to token endpoint. 
 If update is executed in context of login operation (interactive call) – result of lost update is  additional request to user to log in. 
 Both cases are not critical, can be tolerated. 
-- **Lost remove account cache update** 
+- **Lost remove account cache update.** 
 **This type of lost update is dangerous**, cause might lead to deceiving  behavior of MSAL SDK -  remove account operation can be executed successfully but not be reflected in the persistent state of the cache – **application user might execute log out operation successfully but stay signed in**.  
 
 In order to guarantee account removal by MSAL SDK, **remove account API need to confirm successful removal of account** – one way to do it is **re-read persistent cache to confirm that account removed and update was not lost**. 
