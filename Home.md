@@ -13,7 +13,6 @@ Race conditions (as result of unreliable nature of file locks on mac + Linux) ar
  
 It was decided to keep using file lock based cross platform lock + make sure that MSAL + MSAL extension SDK is resilient to possible race conditions. 
 
-
-Here we are going to consider possible race conditions + effects  + mitigation approaches 
+[Race conditions effects + mitigation approaches](https://github.com/AzureAD/microsoft-authentication-extensions-for-java/wiki/Race-conditions)
 
  
