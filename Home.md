@@ -1,4 +1,5 @@
 ###  Welcome to the microsoft-authentication-extensions-for-java wiki!
+
 ****
 * MSAL extension library is implementation of ITokenCacheAccessAspect from https://github.com/AzureAD/microsoft-authentication-library-for-java, which provides token cache persistence in secure permanent memory. 
 
@@ -15,4 +16,5 @@ File locks are not 100% reliable load on Unix based OS – Mac + Linux.
 * It was decided to keep using file lock based cross platform lock + make sure that MSAL + MSAL extension SDK is resilient to possible race conditions. 
 [Race conditions effects + mitigation approaches](https://github.com/AzureAD/microsoft-authentication-extensions-for-java/wiki/Race-conditions)
 
+[Token Cache serialization performance](https://github.com/AzureAD/microsoft-authentication-extensions-for-java/wiki/Token-Cache-serialization-performance)
  
